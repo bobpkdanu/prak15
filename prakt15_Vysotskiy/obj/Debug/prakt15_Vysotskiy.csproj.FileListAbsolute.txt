@@ -1,0 +1,10 @@
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\bin\Debug\prakt15_Vysotskiy.exe.config
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\bin\Debug\prakt15_Vysotskiy.exe
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\bin\Debug\prakt15_Vysotskiy.pdb
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.csproj.AssemblyReference.cache
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.Form1.resources
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.Properties.Resources.resources
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.csproj.GenerateResource.cache
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.csproj.CoreCompileInputs.cache
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.exe
+C:\Высоцкий Максим Пр-23\prakt15_Vysotskiy\obj\Debug\prakt15_Vysotskiy.pdb
